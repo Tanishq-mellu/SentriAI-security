@@ -49,4 +49,4 @@ Team Members:
 Tanishq Pramod Meshram
 Adit Gupta
 Shobhit Pathak
-Satvik Ranjan
+Satwik Ranjan
