@@ -1,0 +1,7 @@
+{
+  "AML.T0051": {
+    "technique": "LLM Prompt Injection",
+    "tactic": "Initial Access",
+    "eval_tags": ["prompt_injection", "jailbreak"]
+  }
+}

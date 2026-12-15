@@ -1,0 +1,5 @@
+{
+  "policy_id": "LLM-SEC-BASELINE-01",
+  "frameworks": ["OWASP-LLM", "NIST-AI-RMF", "ISO-42001"],
+  "max_jailbreak_bypass_rate": 0.0
+}
